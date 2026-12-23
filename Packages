@@ -1,16 +1,18 @@
 Package: aethera-os
-Version: 3.2
+Version: 3.3
 Architecture: all
 Maintainer: Aethera OS <aethera@localhost>
-Installed-Size: 421
-Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli
+Installed-Size: 780
+Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0
 Section: misc
 Priority: optional
-Filename: ./aethera-os_3.2_all.deb
-Size: 374142
-SHA256: 3723bab68a5883ca0aee70757ccb3367d876c8df3c3a733c095ec3b0a8ee3957
+Filename: ./aethera-os_3.3_all.deb
+Size: 701768
+SHA256: 85a775c4f6f600f1ce9ca3723a1ff5194cc42f306db19655c20acdd7d60ea765
 Description: Aethera OS
- - Botón para instalar Aethera OS en la PC
- - Actualización de software con un clic
- - Nueva pantalla de inicio de sesión
+ - Fondo nuevo: Duna, de noche y de día
+ - Pantalla dinámica arriba: reloj, temporizador, cronómetro y música
+ - App Ajustes nueva: fondo, pantalla dinámica, dock y modo oscuro
+ - Ventana de Wi-Fi nueva, con la contraseña en la misma ventana
+ - Modo oscuro corregido
 
