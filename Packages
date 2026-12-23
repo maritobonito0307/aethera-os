@@ -1,15 +1,16 @@
 Package: aethera-os
-Version: 3.1
+Version: 3.2
 Architecture: all
 Maintainer: Aethera OS <aethera@localhost>
-Installed-Size: 420
+Installed-Size: 421
 Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli
 Section: misc
 Priority: optional
-Filename: ./aethera-os_3.1_all.deb
-Size: 373446
-SHA256: 1dd1a9b621cb9da47f754bec3d71b922d010ec2af1f482289bac71c4b5b0a221
+Filename: ./aethera-os_3.2_all.deb
+Size: 374142
+SHA256: 3723bab68a5883ca0aee70757ccb3367d876c8df3c3a733c095ec3b0a8ee3957
 Description: Aethera OS
  - Botón para instalar Aethera OS en la PC
  - Actualización de software con un clic
+ - Nueva pantalla de inicio de sesión
 
