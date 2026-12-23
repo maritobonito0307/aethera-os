@@ -1,0 +1,9 @@
+Origin: Aethera OS
+Label: Aethera OS
+Suite: stable
+Codename: aethera
+Architectures: all amd64
+Date: Wed, 23 Dec 2026 02:24:48 UTC
+SHA256:
+ b712fc0a4079226447b92bdcdc355989184497adf07d4b6723b8f98e66836d81 436 Packages
+ 7cb1f6980f63c8bb4dfd3bdfba3c72d0fb61b77c0b283e135fbd2383bac50f3f 330 Packages.gz
