@@ -1,17 +1,17 @@
 Package: aethera-os
-Version: 4.2
+Version: 4.3
 Architecture: all
 Maintainer: Aethera OS <aethera@localhost>
-Installed-Size: 1442
+Installed-Size: 1444
 Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, clamav, clamav-freshclam, nftables, apparmor, systemd-resolved, libnss-resolve, avahi-daemon, avahi-utils, libnss-mdns, openssh-client, flatpak, appstream, squashfs-tools, libfuse2t64, brightnessctl, playerctl, xinput, rfkill, bluez, curl, python3-numpy, python3-onnxruntime, libxtst6, keyd, pciutils
 Section: misc
 Priority: optional
-Filename: ./aethera-os_4.2_all.deb
-Size: 1246462
-SHA256: 8586227ac5eb389ec72fb439d0eba67dcd9c643e4c1c1e0435ce9d89463d3b34
+Filename: ./aethera-os_4.3_all.deb
+Size: 1247414
+SHA256: 2ce089f4adeb63ae75af9576c6047651766b915a42f30bb9781400ef9195dda1
 Description: Aethera OS
- - Bienvenida nueva: Hola en muchos idiomas y configuración paso a paso
- - Restablecer de fábrica, en Ajustes
- - Elige idioma, país, teclado, Wi-Fi, nombre, contraseña, Face ID y apariencia
- - Puedes volver a ver la bienvenida sin borrar nada
+ - Modo ligero para PCs con poca memoria: se activa solo y se cambia en Ajustes, Apariencia
+ - El instalador del USB incluye la version nueva y la bienvenida
+ - Arreglo: la impresora vuelve a activarse sola
+ - El USB arranca con menos trabajo de fondo
 
