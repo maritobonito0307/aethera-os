@@ -1,19 +1,17 @@
 Package: aethera-os
-Version: 4.1
+Version: 4.2
 Architecture: all
 Maintainer: Aethera OS <aethera@localhost>
-Installed-Size: 1387
+Installed-Size: 1442
 Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, clamav, clamav-freshclam, nftables, apparmor, systemd-resolved, libnss-resolve, avahi-daemon, avahi-utils, libnss-mdns, openssh-client, flatpak, appstream, squashfs-tools, libfuse2t64, brightnessctl, playerctl, xinput, rfkill, bluez, curl, python3-numpy, python3-onnxruntime, libxtst6, keyd, pciutils
 Section: misc
 Priority: optional
-Filename: ./aethera-os_4.1_all.deb
-Size: 1208398
-SHA256: 807fb1dc1ba3290501ceff5051493e0a63cbe4896d93df7e720823962c7f1a06
+Filename: ./aethera-os_4.2_all.deb
+Size: 1246462
+SHA256: 8586227ac5eb389ec72fb439d0eba67dcd9c643e4c1c1e0435ce9d89463d3b34
 Description: Aethera OS
- - Más ligera: el antivirus ya no traba la PC
- - Teclas como en una Mac: Alt + C copia y Alt + V pega
- - Arreglado: Windows + Espacio ya no abre el buscador y cambia el idioma a la vez
- - Mi Pi muestra temperatura, memoria y tus servicios
- - Nuevo Diagnóstico en Ajustes, para saber por qué va lenta
- - La barra de actualización avanza
+ - Bienvenida nueva: Hola en muchos idiomas y configuración paso a paso
+ - Restablecer de fábrica, en Ajustes
+ - Elige idioma, país, teclado, Wi-Fi, nombre, contraseña, Face ID y apariencia
+ - Puedes volver a ver la bienvenida sin borrar nada
 
