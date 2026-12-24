@@ -1,18 +1,19 @@
 Package: aethera-os
-Version: 6.2
+Version: 6.3
 Architecture: all
 Maintainer: Aethera OS <aethera@localhost>
-Installed-Size: 3420
-Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, clamav, clamav-freshclam, nftables, apparmor, systemd-resolved, libnss-resolve, avahi-daemon, avahi-utils, libnss-mdns, openssh-client, flatpak, appstream, squashfs-tools, libfuse2t64, brightnessctl, playerctl, xinput, rfkill, bluez, curl, python3-numpy, python3-onnxruntime, libxtst6, keyd, pciutils, gir1.2-wnck-3.0, xdotool, x11-xserver-utils
+Installed-Size: 3485
+Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, clamav, clamav-freshclam, nftables, apparmor, systemd-resolved, libnss-resolve, avahi-daemon, avahi-utils, libnss-mdns, openssh-client, flatpak, appstream, squashfs-tools, libfuse2t64, brightnessctl, playerctl, xinput, rfkill, bluez, curl, python3-numpy, python3-onnxruntime, libxtst6, keyd, pciutils, gir1.2-wnck-3.0, xdotool, x11-xserver-utils, picom, gir1.2-webkit2-4.1, gstreamer1.0-libav
 Section: misc
 Priority: optional
-Filename: ./aethera-os_6.2_all.deb
-Size: 2887046
-SHA256: 9182cf47563a66c31e53c12abea1083f495220afad49143f115977f1d4ce52af
+Filename: ./aethera-os_6.3_all.deb
+Size: 2904566
+SHA256: c2cae6d1a922231235085a51d03847aaa7cecf0fb4e4428606f94ca2d23ab662
 Description: Aethera OS
- - Aethera Drop: manda archivos a otra PC con Aethera OS, cifrado y con número de seguridad
- - Apps nuevas: Fotos, Música, Calendario y Notas
- - Todas las ventanas a la vista y varios escritorios: Windows + Tab
- - Archivos: vista de lista, ordenar y vistazo con la barra espaciadora
- - Buscador con ajustes y búsquedas recientes; avisos agrupados por app
+ - Navegador de Aethera: pestañas, favoritos, ventana privada y bloqueo de anuncios
+ - Animaciones al abrir, minimizar y cerrar ventanas
+ - Dock: vista previa de las ventanas y apps recientes
+ - Archivos: pestañas y columnas
+ - Teclado en pantalla: Windows + K
+ - Elige qué apps te mandan avisos en Ajustes, Notificaciones
 
