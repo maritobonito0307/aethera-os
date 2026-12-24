@@ -1,17 +1,19 @@
 Package: aethera-os
-Version: 4.3
+Version: 5.0
 Architecture: all
 Maintainer: Aethera OS <aethera@localhost>
-Installed-Size: 1444
+Installed-Size: 1813
 Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, clamav, clamav-freshclam, nftables, apparmor, systemd-resolved, libnss-resolve, avahi-daemon, avahi-utils, libnss-mdns, openssh-client, flatpak, appstream, squashfs-tools, libfuse2t64, brightnessctl, playerctl, xinput, rfkill, bluez, curl, python3-numpy, python3-onnxruntime, libxtst6, keyd, pciutils
 Section: misc
 Priority: optional
-Filename: ./aethera-os_4.3_all.deb
-Size: 1247414
-SHA256: 2ce089f4adeb63ae75af9576c6047651766b915a42f30bb9781400ef9195dda1
+Filename: ./aethera-os_5.0_all.deb
+Size: 1592780
+SHA256: 6c46df4a29735bf06a32444f4ae0d7e4cfb83bbfa8b40380e39f9d3436e5ac93
 Description: Aethera OS
- - Modo ligero para PCs con poca memoria: se activa solo y se cambia en Ajustes, Apariencia
- - El instalador del USB incluye la version nueva y la bienvenida
- - Arreglo: la impresora vuelve a activarse sola
- - El USB arranca con menos trabajo de fondo
+ - Apps nuevas: Archivos, Video y Monitor
+ - Centro de notificaciones dentro del centro de control
+ - Fondo dinámico nuevo: día, atardecer y noche
+ - Mi Pi: envía archivos con un botón
+ - Chromebook: las teclas de brillo, volumen y atrás hacen lo que dicen
+ - Esquinas redondas también en modo ligero
 
