@@ -1,19 +1,20 @@
 Package: aethera-os
-Version: 6.4
+Version: 6.4.1
 Architecture: all
 Maintainer: Aethera OS <aethera@localhost>
 Installed-Size: 3936
 Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, clamav, clamav-freshclam, nftables, apparmor, systemd-resolved, libnss-resolve, avahi-daemon, avahi-utils, libnss-mdns, openssh-client, flatpak, appstream, squashfs-tools, libfuse2t64, brightnessctl, playerctl, xinput, rfkill, bluez, curl, python3-numpy, python3-onnxruntime, libxtst6, keyd, pciutils, gir1.2-wnck-3.0, xdotool, x11-xserver-utils, picom, gir1.2-webkit2-4.1, gstreamer1.0-libav
 Section: misc
 Priority: optional
-Filename: ./aethera-os_6.4_all.deb
-Size: 3259708
-SHA256: 2d6eeb9d60796b027aa5af5956515bdd1425c97c7b573f555fd0de75a397a52b
+Filename: ./aethera-os_6.4.1_all.deb
+Size: 3259956
+SHA256: 0c239c805329ba424e09f560875ecf26b875e2e32c1cca31b3ddd8b6328ee6dc
 Description: Aethera OS
  - Aspecto nuevo de cristal líquido en el dock, la barra, los widgets, los paneles y las barras laterales
- - Animaciones con resorte: paneles, dock, botones, avisos que bajan desde arriba y ventanas al cambiar de tamaño
+ - Animaciones con resorte: paneles, dock, botones y avisos que bajan desde arriba
  - Entrada animada con el logo al iniciar sesión
  - Dos fondos nuevos: Cristal claro y Cristal oscuro, y fundido al cambiar de fondo
  - Iconos con brillo de vidrio y selección luminosa
  - Ajustes → Apariencia: Reducir movimiento y Reducir transparencia
+ - Corregido: al arrastrar una ventana ya no se queda atrás del puntero
 
