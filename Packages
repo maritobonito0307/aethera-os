@@ -1,20 +1,21 @@
 Package: aethera-os
-Version: 6.5
+Version: 6.6
 Architecture: all
 Maintainer: Aethera OS <aethera@localhost>
-Installed-Size: 3988
-Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, clamav, clamav-freshclam, nftables, apparmor, systemd-resolved, libnss-resolve, avahi-daemon, avahi-utils, libnss-mdns, openssh-client, flatpak, appstream, squashfs-tools, libfuse2t64, brightnessctl, playerctl, xinput, rfkill, bluez, curl, python3-numpy, python3-onnxruntime, libxtst6, keyd, pciutils, gir1.2-wnck-3.0, xdotool, x11-xserver-utils, picom, gir1.2-webkit2-4.1, gstreamer1.0-libav
+Installed-Size: 5241
+Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, clamav, clamav-freshclam, nftables, apparmor, systemd-resolved, libnss-resolve, avahi-daemon, avahi-utils, libnss-mdns, openssh-client, flatpak, appstream, squashfs-tools, libfuse2t64, brightnessctl, playerctl, xinput, rfkill, bluez, curl, python3-numpy, python3-onnxruntime, libxtst6, keyd, pciutils, gir1.2-wnck-3.0, xdotool, x11-xserver-utils, picom, gir1.2-webkit2-4.1, gstreamer1.0-libav, ffmpeg
 Section: misc
 Priority: optional
-Filename: ./aethera-os_6.5_all.deb
-Size: 3278528
-SHA256: 8af4aa890e6f09c8ddfb07a87eff6f86cf935f1e9878362316e0e1d50aabdecc
+Filename: ./aethera-os_6.6_all.deb
+Size: 4465574
+SHA256: ac9b5f102aace13f0981a8f89a133245d5ba702501edf0d9ff3524620cc1e996
 Description: Aethera OS
- - Ajustes completo: buscador, tu foto y 22 páginas
- - Nuevas páginas: Cuenta, Wi-Fi, Bluetooth, Pantalla, Apps, Privacidad, Batería, Accesibilidad y Actualizaciones
- - Elige tu color y uno de 4 niveles de cristal, con vista previa
- - Cambia tus atajos de teclado
- - Volumen por aplicación y horario de concentración
- - Gráfica de almacenamiento
- - Arreglado: el dock y los widgets podían no aparecer si la PC iba lenta
+ - Aspecto nuevo de cristal liquido en todo el sistema
+ - Centro de control nuevo: los modulos se abren al tocarlos
+ - Widgets nuevos: hora gigante, musica, bateria, fotos, agenda y disco, con tamanos
+ - Iconos nuevos y cuatro estilos: normal, oscuro, color y cristal
+ - Seis fondos Liquido que cambian con la hora
+ - Musica con caratulas y Fotos renovada
+ - Ventanas mas redondas y pantalla de bloqueo nueva
+ - Grabar la pantalla desde el centro de control
 
