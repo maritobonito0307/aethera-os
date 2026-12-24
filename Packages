@@ -1,16 +1,18 @@
 Package: aethera-os
-Version: 6.1
+Version: 6.2
 Architecture: all
 Maintainer: Aethera OS <aethera@localhost>
-Installed-Size: 3334
+Installed-Size: 3420
 Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, clamav, clamav-freshclam, nftables, apparmor, systemd-resolved, libnss-resolve, avahi-daemon, avahi-utils, libnss-mdns, openssh-client, flatpak, appstream, squashfs-tools, libfuse2t64, brightnessctl, playerctl, xinput, rfkill, bluez, curl, python3-numpy, python3-onnxruntime, libxtst6, keyd, pciutils, gir1.2-wnck-3.0, xdotool, x11-xserver-utils
 Section: misc
 Priority: optional
-Filename: ./aethera-os_6.1_all.deb
-Size: 2862186
-SHA256: 035b2d5dc84ebf1adf3e5d5a63fea277bb1cdb0450bcbd9b19f55ba72629d2f8
+Filename: ./aethera-os_6.2_all.deb
+Size: 2887046
+SHA256: 9182cf47563a66c31e53c12abea1083f495220afad49143f115977f1d4ce52af
 Description: Aethera OS
- - Las teclas y barras de brillo ya funcionan
- - Bocinas de la Samsung Chromebook 3: se encienden solas al entrar
- - Ajustes nuevos: Sonido y brillo, con botón para reparar
+ - Aethera Drop: manda archivos a otra PC con Aethera OS, cifrado y con número de seguridad
+ - Apps nuevas: Fotos, Música, Calendario y Notas
+ - Todas las ventanas a la vista y varios escritorios: Windows + Tab
+ - Archivos: vista de lista, ordenar y vistazo con la barra espaciadora
+ - Buscador con ajustes y búsquedas recientes; avisos agrupados por app
 
