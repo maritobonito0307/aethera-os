@@ -1,19 +1,19 @@
 Package: aethera-os
-Version: 6.3
+Version: 6.4
 Architecture: all
 Maintainer: Aethera OS <aethera@localhost>
-Installed-Size: 3485
+Installed-Size: 3936
 Depends: zenity, pkexec, libnotify-bin, rsync, dconf-cli, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, clamav, clamav-freshclam, nftables, apparmor, systemd-resolved, libnss-resolve, avahi-daemon, avahi-utils, libnss-mdns, openssh-client, flatpak, appstream, squashfs-tools, libfuse2t64, brightnessctl, playerctl, xinput, rfkill, bluez, curl, python3-numpy, python3-onnxruntime, libxtst6, keyd, pciutils, gir1.2-wnck-3.0, xdotool, x11-xserver-utils, picom, gir1.2-webkit2-4.1, gstreamer1.0-libav
 Section: misc
 Priority: optional
-Filename: ./aethera-os_6.3_all.deb
-Size: 2904566
-SHA256: c2cae6d1a922231235085a51d03847aaa7cecf0fb4e4428606f94ca2d23ab662
+Filename: ./aethera-os_6.4_all.deb
+Size: 3259708
+SHA256: 2d6eeb9d60796b027aa5af5956515bdd1425c97c7b573f555fd0de75a397a52b
 Description: Aethera OS
- - Navegador de Aethera: pestañas, favoritos, ventana privada y bloqueo de anuncios
- - Animaciones al abrir, minimizar y cerrar ventanas
- - Dock: vista previa de las ventanas y apps recientes
- - Archivos: pestañas y columnas
- - Teclado en pantalla: Windows + K
- - Elige qué apps te mandan avisos en Ajustes, Notificaciones
+ - Aspecto nuevo de cristal líquido en el dock, la barra, los widgets, los paneles y las barras laterales
+ - Animaciones con resorte: paneles, dock, botones, avisos que bajan desde arriba y ventanas al cambiar de tamaño
+ - Entrada animada con el logo al iniciar sesión
+ - Dos fondos nuevos: Cristal claro y Cristal oscuro, y fundido al cambiar de fondo
+ - Iconos con brillo de vidrio y selección luminosa
+ - Ajustes → Apariencia: Reducir movimiento y Reducir transparencia
 
