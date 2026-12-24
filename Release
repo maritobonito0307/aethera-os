@@ -3,7 +3,7 @@ Label: Aethera OS
 Suite: stable
 Codename: aethera
 Architectures: all amd64
-Date: Thu, 24 Dec 2026 03:13:33 UTC
+Date: Thu, 24 Dec 2026 04:43:13 UTC
 SHA256:
- 431256b53722ea8f3618efcc395cfabf8070e9a913de6968ec542cba9c24db03 1007 Packages
- 10c2b378a34e02e998fcdc2fcfcd0cca838e1d1d95cad22d812084065cb3d1b8 657 Packages.gz
+ 33c57f26c9ccf3b542d2a65e19eb549fcf2f4b0ee901468e518898eda867bd18 1142 Packages
+ 1565132f9de9b72b4838086ca21083a48512ea3a92a64498ad97676406db6896 732 Packages.gz
